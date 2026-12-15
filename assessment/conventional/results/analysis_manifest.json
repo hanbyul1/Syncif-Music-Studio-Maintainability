@@ -1,0 +1,408 @@
+{
+  "included": [
+    {
+      "file": "modules/adaptive_transition.py",
+      "sha256": "00e5ae0a072afc2d244e8230004aa9758407eca12053045dd3f4a975a8579f84"
+    },
+    {
+      "file": "modules/analyze_transitions.py",
+      "sha256": "fdee57542edb24c07a3cc1b23a4141f26eb40536d25c632c30a77d97773d74b3"
+    },
+    {
+      "file": "modules/audio_analyzer.py",
+      "sha256": "8492f9ee7043f16c3e5ba936ef21c67d69c7e42b301b1e1fd75ae36089ec47e0"
+    },
+    {
+      "file": "modules/audio_mixer.py",
+      "sha256": "28306099455da03a2bc2a38c65eceec03ff0403443c8c3ba9813413b94f81205"
+    },
+    {
+      "file": "modules/audio_mixer_v2.py",
+      "sha256": "34624f2d5e9e1c34dd41029b36dd6dd009968fa8eac33a5b3620e2d4185443ac"
+    },
+    {
+      "file": "modules/audio_selection.py",
+      "sha256": "731c1edf03aeb510ee66917e9125a25056f2c3fd0a67667dd184d57df786ef92"
+    },
+    {
+      "file": "modules/clap_analyzer.py",
+      "sha256": "e68bc00f6c9ffd72cf53014e5b727ee28c72d4357c1d79a3296e0e1ff2307084"
+    },
+    {
+      "file": "modules/comfort_flow_feedback.py",
+      "sha256": "e8c4cfa5611b060c55db1ace581059d9f6d28cdbfb20f570ccaf587cd00698b4"
+    },
+    {
+      "file": "modules/comfort_flow_import.py",
+      "sha256": "ec253535767d28778b023942853245332ab64398c93d281df408fe850a5e053f"
+    },
+    {
+      "file": "modules/comfort_flow_plan.py",
+      "sha256": "6891563f2f78c8835fa3fc738bc8646f1b60d4890d9bc83163aa9b14f8b32578"
+    },
+    {
+      "file": "modules/comfort_flow_plan_2h.py",
+      "sha256": "dab6fe4d1767c2a9406bbef145a3588e33c648ad7fe0fec45305f3696e36accb"
+    },
+    {
+      "file": "modules/comfort_flow_production.py",
+      "sha256": "93ce80fadc14ad734c637979ccbf1e0519388d9916a258e14fbf84d146593ee7"
+    },
+    {
+      "file": "modules/comfort_flow_transitions.py",
+      "sha256": "9a82240d905970119e9c2a6a970949951889225e1d3c21857686034ebeb1bd7d"
+    },
+    {
+      "file": "modules/comfort_flow_transitions_2h.py",
+      "sha256": "d891f74eb0b85293027f92fbb4b1f0d98fb627271f1562884331777467970ada"
+    },
+    {
+      "file": "modules/feedback_manager.py",
+      "sha256": "77bc00b59952962ecc2f4cf1159bc6d0041525bbd936c10c20807f6570b414c6"
+    },
+    {
+      "file": "modules/gentle_flow_import_phase17.py",
+      "sha256": "16f41f5ba72b05ee5c5db07101e8f58f84b38303464aae3ce7c00bb6c3f17a2b"
+    },
+    {
+      "file": "modules/gentle_flow_import_phase22.py",
+      "sha256": "827a5fb5c9d0e223f2aca3c966455a51d249ef1330c60ce51ebe9e5eb6a427b9"
+    },
+    {
+      "file": "modules/gentle_flow_plan_2h.py",
+      "sha256": "f43ece6d97f58a16bf7437307bd79ecf40317e55e987ca9a305a0a311b5a0076"
+    },
+    {
+      "file": "modules/gentle_flow_plan_phase17.py",
+      "sha256": "28bc62635fb26f8e937b09bb6eb5ca3dab0118cde59e43a71a9fcacbc0753c71"
+    },
+    {
+      "file": "modules/gentle_flow_plan_phase22.py",
+      "sha256": "1e72696998ea325155897ae70b07960ad9757957ba975e6fcabefd7100e6863e"
+    },
+    {
+      "file": "modules/gentle_flow_production.py",
+      "sha256": "0f6e28ce13ff2647db53cf5e59ac2f9c7fbeb32077d14ef459cdde684751ba0d"
+    },
+    {
+      "file": "modules/gentle_flow_production_phase17.py",
+      "sha256": "49534f603fe3f331cf308241aa2488e608d7caba55c77aa32004a16ec82336f3"
+    },
+    {
+      "file": "modules/gentle_flow_production_phase22.py",
+      "sha256": "43d078f8f9970281a29f0a47038529b8939d01925c1ec16e5b4c48ffb4d5f479"
+    },
+    {
+      "file": "modules/gentle_flow_replace.py",
+      "sha256": "7abdea223e2c5dc79951b79392379d7c85e9548df8f507065fa5d8242aaa22a4"
+    },
+    {
+      "file": "modules/gentle_flow_transitions_2h.py",
+      "sha256": "f86b25e8f586d96e400ab5ab17a3d9bf602e4262c20d7f19815ddd2245c2c4ca"
+    },
+    {
+      "file": "modules/gui_comfort_flow.py",
+      "sha256": "0e405134c399c127ae90d79e12e123a27a7fdcbf7d2c8645877dc9d1eb705f0d"
+    },
+    {
+      "file": "modules/gui_common.py",
+      "sha256": "5c44c38f4b2487ddada29beacd1c3e639e114ace03d6d8603cae09f823ecd7f7"
+    },
+    {
+      "file": "modules/gui_outputs.py",
+      "sha256": "0f42201f6f140386c517a79a2e300d693e97f651a62cc6bd50ed8a560e8372c8"
+    },
+    {
+      "file": "modules/gui_playlist_builder.py",
+      "sha256": "c7510f8eadf6645a5667e31a25653ca7d602b1146638b5c7a6b99c147646b2dc"
+    },
+    {
+      "file": "modules/gui_production.py",
+      "sha256": "35e1d45e19e8ea62da62de900cb482eff45c162616f7acfdc76dd9bc87ed95af"
+    },
+    {
+      "file": "modules/gui_publication_display.py",
+      "sha256": "f16ec49fbf59ea88ef2ece724fd357f9e264c0cea3a7eeb9d3020b4f4ffec01f"
+    },
+    {
+      "file": "modules/gui_recommendations.py",
+      "sha256": "7385f9ff5bb489e935902f11fc5787cd91301e6c5ff47b508f3c8466b3c0da74"
+    },
+    {
+      "file": "modules/gui_single_publication_history.py",
+      "sha256": "19235b1af51f7b3674a7086b9ba5e94c7026147174abe281950fcd5d54c3d996"
+    },
+    {
+      "file": "modules/gui_single_song.py",
+      "sha256": "3deedb1b39e4faaa2567e9ce16353db5134f1b4a57480380509091ae33540a40"
+    },
+    {
+      "file": "modules/gui_single_song_publishing.py",
+      "sha256": "d72d42ce186d278b5afc6ec8a2a1e78869b987b124cf8e10f1a747d937b212b8"
+    },
+    {
+      "file": "modules/gui_storage.py",
+      "sha256": "6420c5d691d59c1c57c003cb74f8c40e782f6d9e18304944f40e2cba251cba80"
+    },
+    {
+      "file": "modules/gui_storage_cleanup.py",
+      "sha256": "1912c89ea2606308fbb38771e1931612dc100296cd4e13001b9919431faf55f5"
+    },
+    {
+      "file": "modules/gui_storage_status.py",
+      "sha256": "baa47ca16ccf9cbecaff060ab126d3e66a03db1a2601ae5ba793b0f7dbbf4db1"
+    },
+    {
+      "file": "modules/gui_trending_manager.py",
+      "sha256": "5160c27afefeb1f1ccc533c00effb924464665ec1e654c9e0ca9615023479afb"
+    },
+    {
+      "file": "modules/gui_youtube_controls.py",
+      "sha256": "907cb64fe40e1717aea6e7e94187d6cf7d9672c6fb8de3aaeee555130074a17c"
+    },
+    {
+      "file": "modules/gui_youtube_management.py",
+      "sha256": "ed5a8ce884ab3c63f8c67175eb6cfe804a70627491c796b1522020416debf142"
+    },
+    {
+      "file": "modules/gui_youtube_playlists.py",
+      "sha256": "9e8873c5c7a7c6b0a81405febc2d0305b7338cd391bb64c4e9d9c1561fe02887"
+    },
+    {
+      "file": "modules/gui_youtube_publishing.py",
+      "sha256": "c0c0a902883883f9175d5eba0a3e22812d00cc875ea18ecf0026d9232a1ba0be"
+    },
+    {
+      "file": "modules/library_scanner.py",
+      "sha256": "1a27f950fe084ac869000275ec5b930e05f8b1e1b9161337cff97a420d59bf60"
+    },
+    {
+      "file": "modules/library_scanner_v1.py",
+      "sha256": "7cafcc76877f89c6a0e22772e9197622d5400aa15da6c136e8e03724802d4bdc"
+    },
+    {
+      "file": "modules/life_stories_import_phase20.py",
+      "sha256": "c0ef8626d343c382647ba08e77346ec219689579681022202f9c48693b95a45c"
+    },
+    {
+      "file": "modules/life_stories_import_phase21.py",
+      "sha256": "c185604a2f2133f922026d76310f9b65760e5e0cfc93e4f44a2e8556296dfcf8"
+    },
+    {
+      "file": "modules/life_stories_plan_phase20.py",
+      "sha256": "f00d970dc24b7c081836fc0ca06de50195f4c5e394f656f853f13eaeb2626a5d"
+    },
+    {
+      "file": "modules/life_stories_plan_phase21.py",
+      "sha256": "607736f473b8cff2220855a00fb093b25cefa9c2e4e4f9b0f45d23a1e875e248"
+    },
+    {
+      "file": "modules/life_stories_production_phase20.py",
+      "sha256": "cdca96ae72a4db90ec910d61edd39104c8187956ee3fa206166e5ed45b52d830"
+    },
+    {
+      "file": "modules/life_stories_production_phase21.py",
+      "sha256": "6f3cdb4a8ded20bb4abff581e37265c030dee6e0add2d1c53565beaa2bc7c397"
+    },
+    {
+      "file": "modules/metadata_parser.py",
+      "sha256": "097b0ef4be592e8248674243ce2195b89af5ed9c25b93f97b6d32b41fd561370"
+    },
+    {
+      "file": "modules/old_stories_import_phase19.py",
+      "sha256": "a5fc6199d46c08720c6c6e8b9f50ea499edb860b702bb9f645c24ba035d2fc1e"
+    },
+    {
+      "file": "modules/old_stories_plan_phase19.py",
+      "sha256": "655ccc39ead0753e3038918f036e5bf7f333303f5b1abd9e318fde2b86654d8b"
+    },
+    {
+      "file": "modules/old_stories_production_phase19.py",
+      "sha256": "3251a35443e80a569636087c4384daca95b466ba3ed8cf3e145ab341b8e6f918"
+    },
+    {
+      "file": "modules/output_organizer.py",
+      "sha256": "4eaf38db4d831cd86545fe5cb1727fdb807778182bbb076e8352bbf1efb149ab"
+    },
+    {
+      "file": "modules/playlist_generator.py",
+      "sha256": "56d6d4e180d78fb8b26bff2f87d8c24c2cd1956dec70b48a1b01df2399538150"
+    },
+    {
+      "file": "modules/playlist_matcher.py",
+      "sha256": "1b03bb25333ca12d19ab7618818679b885c18dd8c3796e224e09b33388c909f3"
+    },
+    {
+      "file": "modules/playlist_optimizer.py",
+      "sha256": "00202fefcbea08b4d859bdf5583d7cf2668517168f79d424fb67d5edcdecad86"
+    },
+    {
+      "file": "modules/post_production_cleanup.py",
+      "sha256": "22a96074cc230cee8d296392a492d5d7575065bd0213ae0e47693ce42eb942a4"
+    },
+    {
+      "file": "modules/production_manager.py",
+      "sha256": "5c65cbb0be522134044e442654e4ef41fe1ebc9383ec0ad9f79d8ad65ece8bce"
+    },
+    {
+      "file": "modules/publication_generator.py",
+      "sha256": "31527f0ea89f834221517dc035c88930a74b2e35457f64e166784485263c3c51"
+    },
+    {
+      "file": "modules/publication_refresh.py",
+      "sha256": "b25c63141a48ffe34496ea2a608534d5779a4b59f4bbcafbf11851de38a4d3e2"
+    },
+    {
+      "file": "modules/recommendation_engine_v3.py",
+      "sha256": "5cbbb45b31a354ca574f156aca8fe71974292b290d74504b75f219f3a1ff962c"
+    },
+    {
+      "file": "modules/recommendation_validator.py",
+      "sha256": "d20e5c3f11851df91efceedad85bbcac6387345dc7bc3bba7329b3a7c948df36"
+    },
+    {
+      "file": "modules/recommendation_validator_v2.py",
+      "sha256": "977dbf8cfb9c42d12b20832d5e9f3c1e3bbfc394cf408f1c033b9c270db76ca0"
+    },
+    {
+      "file": "modules/rhythmic_flow_import.py",
+      "sha256": "e0ad90750017224dc59770e2277d0956572831afcab80e966cb3351f838af5f9"
+    },
+    {
+      "file": "modules/rhythmic_flow_plan.py",
+      "sha256": "6fbf6712068c0d4310ccd00725395dfb59792b0b5be9472d66418f508925e68a"
+    },
+    {
+      "file": "modules/rhythmic_flow_production.py",
+      "sha256": "45578b66e935d83f606e9288c23fc2edc76d42fc6c684f91f430f78e04ffa7b2"
+    },
+    {
+      "file": "modules/similarity_engine.py",
+      "sha256": "b67d3535549299b0cb21f7bc7eb58d359ef5cc56202b6ff274c18435d2d5383f"
+    },
+    {
+      "file": "modules/similarity_engine_v2.py",
+      "sha256": "75518a13190fb5d3f322a84cf59ff3a8868664704db759f8f1dd3abb8f4ae8a6"
+    },
+    {
+      "file": "modules/single_song_duplicate_guard.py",
+      "sha256": "1742e29bc970294da74c54fcb89a5cf83c109ca1e4a2a5077298d95dac6e8f97"
+    },
+    {
+      "file": "modules/single_song_library.py",
+      "sha256": "2aea5d551e92e8f0d101572661dd0afdba7c48e9588656be0db3909ddd5fb69c"
+    },
+    {
+      "file": "modules/single_song_management.py",
+      "sha256": "4984c9919d748ffb958ffc5f7c2fd9b85d4f2b2b8451f90e480710f7829e2a25"
+    },
+    {
+      "file": "modules/single_song_outputs.py",
+      "sha256": "135ca179909196ce672ebc14ad889ea61fddfd0609f89783140bafca7c7c6b8b"
+    },
+    {
+      "file": "modules/single_song_publishing.py",
+      "sha256": "95a2d3dc4fd15f0ce8e13f9d0bcd9663ced4ac9b53760782f30ee3471899c359"
+    },
+    {
+      "file": "modules/single_song_video.py",
+      "sha256": "fe9b02580c809ec1b19301f01bce80d6f359bfbdfaac6d2ffd64fac656c4f023"
+    },
+    {
+      "file": "modules/storage_cleanup.py",
+      "sha256": "f595dfb48ec971077b00e2a41fdecbbeb44468dc341d4bf48062b83a3f89778d"
+    },
+    {
+      "file": "modules/storage_manager.py",
+      "sha256": "e6656a98484e6d7f7045b513576fda7502fc0c7adf81faab5c6982987c28c4c8"
+    },
+    {
+      "file": "modules/studio_gui_backend.py",
+      "sha256": "9df5e068580b9e7d587d841045c2b1fa4b7215004036e9e8932f296d766afafa"
+    },
+    {
+      "file": "modules/transition_optimizer.py",
+      "sha256": "6833665fe937191fe16ee87a4ef69747ced588fbbeccfaa0b2bf4bb3018c339d"
+    },
+    {
+      "file": "modules/trending_manager.py",
+      "sha256": "d852a9d16940cc1ff1cd19bdd8b4d98f2019b74de88974c51b72e65598195f4e"
+    },
+    {
+      "file": "modules/trending_scheduler.py",
+      "sha256": "bdd3916ab22f12ffcfd7b08993238c3ca2fab05c5da4846c548ab92a42ebe15c"
+    },
+    {
+      "file": "modules/video_renderer.py",
+      "sha256": "3afa2c1b89b89199f9eb0f5730c0f13171f27b3abb0419773d05a1d10bef922b"
+    },
+    {
+      "file": "modules/youtube_auth.py",
+      "sha256": "d9e194152b7ef77655279d8d38dfc6e00a98bf047169232e23c7a7495ce27242"
+    },
+    {
+      "file": "modules/youtube_playlist_management.py",
+      "sha256": "67e0186903ee8970a4bee1cd3bf7f37b849980c091efa8d228fda52ad1086a9c"
+    },
+    {
+      "file": "modules/youtube_publication_history.py",
+      "sha256": "1d6f07e02f9770d624e908d2576e2234b2b91424725b20cd0314c756e394e01c"
+    },
+    {
+      "file": "modules/youtube_publishing_options.py",
+      "sha256": "1aa54a593db5d34e94210becb2c9c5c83ffc997a56d8a13b086dd883eb4a3eb4"
+    },
+    {
+      "file": "modules/youtube_uploader.py",
+      "sha256": "d24406bf781c2d684825e9511de24b52aa9de449fa25c8226cf7afb2a1e17619"
+    },
+    {
+      "file": "modules/youtube_volume_management.py",
+      "sha256": "d15cfe30162b86ec8d336080abe9222886fa6657c79c433c8f3ae663de6edc6c"
+    },
+    {
+      "file": "studio.py",
+      "sha256": "a6cc6e4539fb4f1817ecc987f961a50507ce36c9bdb0dcb85700d6a8798d40df"
+    }
+  ],
+  "excluded": [
+    "modules/gui_outputs_phase7_5_backup.py",
+    "modules/gui_outputs_phase8_3_3_backup.py",
+    "modules/gui_outputs_phase8_4_backup.py",
+    "modules/gui_playlist_builder_phase9_2_backup.py",
+    "modules/gui_production_phase9_2_backup.py",
+    "modules/gui_single_song_phase12_1_backup.py",
+    "modules/gui_single_song_phase12_2_backup.py",
+    "modules/gui_single_song_publishing_phase12_4_2_backup.py",
+    "modules/gui_single_song_publishing_phase12_5_backup.py",
+    "modules/gui_storage_phase8_3_1_backup.py",
+    "modules/gui_storage_phase8_3_2_backup.py",
+    "modules/gui_storage_phase8_3_backup.py",
+    "modules/gui_trending_manager_phase13_3_backup.py",
+    "modules/gui_youtube_publishing_phase16_5_backup.py",
+    "modules/gui_youtube_publishing_phase7_4_backup.py",
+    "modules/gui_youtube_publishing_phase7_5_backup.py",
+    "modules/gui_youtube_publishing_phase7_6_backup.py",
+    "modules/gui_youtube_publishing_phase8_3_3_backup.py",
+    "modules/gui_youtube_publishing_phase8_4_backup.py",
+    "modules/library_scanner_phase16_1_backup.py",
+    "modules/playlist_generator_v1_1_backup.py",
+    "modules/playlist_generator_v1_backup.py",
+    "modules/production_manager_phase2_backup.py",
+    "modules/production_manager_phase9_2_backup.py",
+    "modules/production_manager_v1_0_backup.py",
+    "modules/rhythmic_flow_import_phase16_1_backup.py",
+    "modules/single_song_management_phase12_6_1_backup.py",
+    "modules/single_song_video_phase12_2_backup.py",
+    "modules/storage_manager_phase8_2_1_backup.py",
+    "modules/storage_manager_phase8_2_backup.py",
+    "modules/storage_manager_phase8_3_1_backup.py",
+    "modules/studio_gui_backend_phase1_backup.py",
+    "modules/trending_manager_phase13_2_1_backup.py",
+    "modules/trending_manager_phase13_2_backup.py",
+    "modules/youtube_uploader_phase7_3_backup.py"
+  ],
+  "scope": "studio.py and modules Python files excluding backup names and test/cache directories",
+  "quartile": "inclusive linear interpolation",
+  "coupling": "distinct internal static import targets including local imports; excludes self; dynamic imports and subprocess links not measured"
+}

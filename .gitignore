@@ -1,0 +1,53 @@
+# Authentication and secrets
+credentials/
+secrets/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*token*.json
+*secret*.json
+*credentials*.json
+client_secret*
+credentials.json
+secrets.toml
+
+# Private configuration and runtime data
+config/
+database/
+data/
+cache/
+logs/
+jobs/
+outputs/
+playlists/
+single_song_outputs/
+single_song_records/
+retired_productions/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Media files
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.mp4
+*.mov
+
+# Backups and archives
+backups/
+*backup*.py
+*.bak
+*.zip
+
+# System and Python files
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
